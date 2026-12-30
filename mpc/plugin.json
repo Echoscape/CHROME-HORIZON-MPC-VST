@@ -1,0 +1,18 @@
+{
+  "name": "Chrome Horizon",
+  "manufacturer": "ECHOSCAPE",
+  "version": "1.1.0",
+  "format": "vst2",
+  "kind": "instrument",
+  "uid": "EztM",
+  "supportsMPE": true,
+  "numInputs": 0,
+  "numOutputs": 2,
+  "category": "Synth",
+  "file32": "VST/chrome-horizon-arm32.so",
+  "file64": "VST/chrome-horizon-arm64.so",
+  "description": "Chrome Horizon: a synth with 31 sounds shown as chrome sculptures over a sunset sea. Chord mode, a 32-step arpeggiator, a 32-step stereo gate, three envelopes, three LFOs, six effect slots, MPCe pad corners and mod cables. 18 ready-made sounds, and it reads your own preset library.",
+  "author": "ECHOSCAPE",
+  "url": "https://www.thumpermusic.us/",
+  "license": "MIT"
+}

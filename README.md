@@ -2,7 +2,17 @@
 
 Chrome Horizon for the Akai MPC standalone (MPC OS), by ECHOSCAPE.
 
+![The pages of Chrome Horizon 1.1](thumbnails/pages.jpg)
+
+Version 1.1.0 has a new interface: 31 sounds as chrome sculptures over a sunset sea, a skyline arpeggiator, MPCe pad corners and mod cables.
+Source, pages and build steps: [mpc/README-MPC.md](mpc/README-MPC.md).
+
 ## Downloads
+
+- [`Chrome-Horizon-1.1.0-MPC-Gen1-arm32.zip`](releases/Chrome-Horizon-1.1.0-MPC-Gen1-arm32.zip) — 16 MB
+- [`Chrome-Horizon-1.1.0-MPC-Gen2-arm64.zip`](releases/Chrome-Horizon-1.1.0-MPC-Gen2-arm64.zip) — 16 MB
+
+Older version:
 
 - [`Chrome-Horizon-1.0.0-MPC-Gen1-arm32.zip`](releases/Chrome-Horizon-1.0.0-MPC-Gen1-arm32.zip) — 944K
 - [`Chrome-Horizon-1.0.0-MPC-Gen2-arm64.zip`](releases/Chrome-Horizon-1.0.0-MPC-Gen2-arm64.zip) — 968K
