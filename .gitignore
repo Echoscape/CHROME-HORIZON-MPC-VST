@@ -1,0 +1,4 @@
+build/
+mpc/build/
+mpc/skin/images/
+__pycache__/
